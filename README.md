@@ -1,3 +1,5 @@
+Last updated: 2026-12-05
+
 # مكتبة akracer للغة APL
 
 مكتبة py_mini_racer للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `py_mini_racer`.
